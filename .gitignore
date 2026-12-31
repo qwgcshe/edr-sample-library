@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+_secrets/
+secrets/
+*.key
+*.pem
+
+# Never commit actual samples or runtime data
+manifest.csv
+incoming/
+reports/
+malware/
+benign/
+telemetry/
+synthetic/
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.elf
+*.dylib
+*.bin
+*.pcap
+*.evtx
